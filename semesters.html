@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semesters | StudyHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: #fff;
+        }
+
+        header {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(8px);
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(6px);
+            transition: transform 0.4s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: rgba(0, 0, 0, 0.3);
+            color: #ccc;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">📚 StudyHub</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="plans.html">Plans</a>
+            <a href="download.html">Download</a>
+            <a href="help.html">Help</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>Select Your Semester</h1>
+        <div class="grid">
+            <div class="card" onclick="location.href='sem1.html'">
+                <h2>Semester 1</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+            <div class="card" onclick="location.href='sem2.html'">
+                <h2>Semester 2</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+            <div class="card" onclick="location.href='sem3.html'">
+                <h2>Semester 3</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+            <div class="card" onclick="location.href='sem4.html'">
+                <h2>Semester 4</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+            <div class="card" onclick="location.href='sem5.html'">
+                <h2>Semester 5</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+            <div class="card" onclick="location.href='sem6.html'">
+                <h2>Semester 6</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+            <div class="card" onclick="location.href='sem7.html'">
+                <h2>Semester 7</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+            <div class="card" onclick="location.href='sem8.html'">
+                <h2>Semester 8</h2>
+                <p>Subjects, PDFs, Guess Papers, PYQs</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        Designed by Exam Helper's — Team  © 2025
+    </footer>
+</body>
+
+</html>
